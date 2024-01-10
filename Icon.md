@@ -58,14 +58,6 @@ The `Icon` component accepts the following props:
 
 You can apply custom styles and classes to adjust the appearance of the icons as needed. 
 
-## Accessibility
-
-Ensure that icons have appropriate alt text or labels for screen readers, as applicable.
-
-## Browser Support
-
-The `Icon` component is compatible with all modern web browsers, including Chrome, Firefox, Safari, and Edge.
-
 ## Contributing
 
 Contributions to enhance the `Icon` component are welcomed. Follow the project's contribution guidelines for submitting bug fixes, feature requests, or enhancements.
