@@ -9,7 +9,7 @@ The `Grid` component is a flexible and customizable grid layout system for React
 To use the `Grid` component, first import it into your React project:
 
 ```jsx
-import Grid from './path/to/Grid';
+const { Grid } = window.$_gooee.framework;
 ```
 
 ## Usage
