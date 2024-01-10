@@ -9,7 +9,7 @@ The `Scrollable` component is a custom React component designed to provide a cus
 To use the `Scrollable` component in your React application, import it as follows:
 
 ```jsx
-import Scrollable from './path/to/Scrollable';
+const { Scrollable } = window.$_gooee.framework;
 ```
 
 ## Usage
