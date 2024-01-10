@@ -41,14 +41,6 @@ The `Button` component accepts the following props:
 
 The component uses a set of predefined CSS classes to style the button based on the props provided. It's easy to extend or override these styles by passing your own class names or style objects.
 
-## Accessibility
-
-This component follows basic accessibility guidelines, ensuring that it's usable by people with disabilities. However, always ensure that you meet all accessibility requirements in your specific use case.
-
-## Browser Support
-
-The `Button` component is compatible with all modern web browsers, including Chrome, Firefox, Safari, and Edge.
-
 ## Examples
 
 Here are some examples of how to use the `Button` component:
