@@ -43,9 +43,9 @@ The `Icon` component accepts the following props:
 ```
 
 ### Font Awesome Icon
-
 ```jsx
 <Icon fa className="custom-class" icon="coffee" />
+<Icon fa className="custom-class" icon="solid-caret-right" />
 ```
 
 ### SVG Icon
