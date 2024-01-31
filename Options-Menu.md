@@ -75,6 +75,22 @@ The XML file is crucial as it defines the UI layout for your settings. Each sett
 ### Step 4: Binding C# Properties to XML
 Ensure that the properties in your C# class match the `isChecked` attributes in the XML. For example, the `Test` property in the C# class corresponds to the `<checkbox isChecked="Test" />` element in the XML.
 
+### Step 6: Editing plugin definition
+You need to also edit your plugin definition to include IGooeeSettings and the new Settings property:
+
+```c#
+[ControllerTypes(typeof(ExampleController))]
+[GooeeSettingsMenu(typeof(ExampleSettings))]
+public class ExamplePlugin : IGooeePluginWithControllers, IGooeeSettings
+{
+    public string Name => "Example";
+    public string ScriptResource => "MyAssembly.Resources.ui.js";
+
+    public IController[] Controllers { get; set; }
+    public GooeeSettings Settings { get; set; }
+}
+```
+
 ### Step 5: Testing and Debugging
 As this is an experimental feature, thorough testing is crucial. Check the integration of the settings within the game and ensure that the UI behaves as expected. Report any bugs or issues for further development and refinement.
 
