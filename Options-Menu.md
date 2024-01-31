@@ -3,6 +3,9 @@
 ### Overview
 The `GooeeSettings` class is an integral part of the Gooee UI framework, designed to facilitate the creation of in-game options menus in Cities Skylines 2 mods. This documentation provides a step-by-step guide on implementing the `GooeeSettings` class along with XML markup to create a customized settings interface for your mod.
 
+### Note
+These settings automatically get saved into the games storage.
+
 ### Step 1: Creating the Settings Class
 Begin by extending the `GooeeSettings` class. This custom class will hold the settings for your mod. Below is an example implementation:
 
